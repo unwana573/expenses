@@ -1,0 +1,51 @@
+BACKEND DEVELOPMENT WITH FASTAPI (PYTHON PROGRAMMING LANG)
+
+creation of endpoints (URL, ROUTE) that return resoucres
+
+these endpoint van then be intereacted with by other developer, using a process called API
+
+
+API - application programming interface : its a process of interacting with endpoints, where:
+    request is sent to the endpoint
+    endpoint return response
+
+
+creating these endpoint requires special tool: djangorestframework, typescript, fastapi, etc,
+
+fast is a tool that we use to build these endpoint
+
+python programming lang work
+
+    BASIC ARITHMETIC OPERATOR
++
+-
+/
+*
+// - integer division
+%
+
+CONDITIONAL OPERATOR
+>
+<
+>=
+<=
+==
+!=
+
+LOGICAL OPERATOR FOR CONDITIONAL OPERATION
+and
+or
+not
+
+
+LOOP
+loop is basiclly repeatition
+
+TYPES OF LOOP
+for loop: repeats things based on the number of items we have on a specific data structure
+while loop: repeats things based on a condition 
+
+LOOP KEY WORDS
+    break : terminates the loop instantly
+    continue : skips the current iteration
+create a class called number which has a single class atribute called multipliers, and a cons

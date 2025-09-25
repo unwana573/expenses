@@ -1,0 +1,50 @@
+{
+    "expenses": [
+        {
+            "id": 1,
+            "description": "svfr",
+            "amount": 123234.0,
+            "date": "2025-09-24",
+            "category": "fefsre"
+        },
+        {
+            "id": 2,
+            "description": "tfefeb",
+            "amount": 1234.0,
+            "date": "2025-09-24"
+        },
+        {
+            "id": 3,
+            "description": "entertainment",
+            "amount": 500.0,
+            "date": "2025-09-25"
+        },
+        {
+            "id": 4,
+            "description": "food",
+            "amount": 1000.0,
+            "date": "2025-09-25"
+        },
+        {
+            "id": 5,
+            "description": "AESDFVWF",
+            "amount": 12343.0,
+            "date": "2025-09-25"
+        },
+        {
+            "id": 6,
+            "description": "fvree",
+            "amount": 13234.0,
+            "date": "2025-09-25",
+            "category": "fwer"
+        },
+        {
+            "id": 7,
+            "description": "1234",
+            "amount": 12342.0,
+            "date": "2025-09-25",
+            "category": "errrsd"
+        }
+    ],
+    "budgets": {}
+}
